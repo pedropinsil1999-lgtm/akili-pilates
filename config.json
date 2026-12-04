@@ -1,0 +1,51 @@
+{
+  "LEIA-ME": "Este e o unico arquivo para trocar dados do estudio. Depois de editar, rode: node build.mjs (gera o index.html). Campos com confirmado=false NAO aparecem no site.",
+
+  "whatsapp": "",
+  "whatsapp_ajuda": "Formato 55DDDNUMERO, so digitos. Candidato a confirmar: 24 999044304 (escrever como 5524999044304). Vazio = o botao abre o WhatsApp sem destinatario.",
+  "mensagemWhatsapp": "Olá, vi o site do Akili e quero agendar uma aula experimental",
+
+  "nome": "Akili Pilates",
+  "instagram": "akilipilatesoficial",
+  "rua": "R. Arizio Maciel",
+  "bairro": "Morada da Montanha",
+  "cidade": "Resende",
+  "uf": "RJ",
+  "numeroESala_CONFIRMAR": "351, sala 8",
+  "numeroESala_ajuda": "O site nao mostra numero nem sala (regra da skill: so rua e bairro). Guardado aqui para consulta.",
+
+  "donaOuInstrutora": "",
+
+  "horarios_confirmado": false,
+  "horarios_ajuda": "Vieram do Wellhub. Com confirmado=false o site marca como a confirmar e nao mostra 'aberto agora'. Com true, ele passa a mostrar.",
+  "horarios": [
+    { "dias": "Segunda a sexta", "dias_attr": "mon-fri", "horas": "6h às 19h" },
+    { "dias": "Sábado", "dias_attr": "sat", "horas": "8h às 15h" },
+    { "dias": "Domingo", "dias_attr": "sun", "horas": "8h às 12h" }
+  ],
+
+  "google": { "nota": "5,0", "avaliacoes": "mais de 24", "mostrar": true },
+  "google_ajuda": "Dado informado no briefing, marcado como a confirmar. mostrar=false esconde a linha. Confirme o numero atual no Google e atualize.",
+
+  "aceitaWellhub": false,
+  "aceitaTotalPass": false,
+
+  "planos": [],
+  "planos_ajuda": "Lista de { nome, preco, descricao }. Vazia = o site mostra 'Valores sob consulta pelo WhatsApp' e nenhum numero.",
+
+  "estrutura": [
+    { "item": "Ar-condicionado", "confirmado": false },
+    { "item": "Armários", "confirmado": false },
+    { "item": "Estacionamento", "confirmado": false },
+    { "item": "Wi-fi", "confirmado": false },
+    { "item": "Área de alongamento", "confirmado": false },
+    { "item": "Balança de bioimpedância", "confirmado": false },
+    { "item": "Cadeira de massagem", "confirmado": false },
+    { "item": "Tapete de ioga", "confirmado": false },
+    { "item": "Bebedouro", "confirmado": false }
+  ],
+  "estrutura_ajuda": "So os itens com confirmado=true aparecem. Nenhum confirmado = a secao some.",
+
+  "avaliacoes": [],
+  "avaliacoes_ajuda": "Cole de 3 a 5 como { nome, texto }, com o nome real do avaliador. Vazio = a secao some."
+}

@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="pt-BR" data-type="place" data-radius="soft" data-buttons="block" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Akili Pilates: pilates e musculação em Resende, RJ</title>
+<meta name="description" content="Estúdio de pilates e musculação na Morada da Montanha, em Resende. Aulas de segunda a domingo. Agende uma aula experimental pelo WhatsApp.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Akili Pilates: pilates e musculação em Resende, RJ">
+<meta property="og:description" content="Agende uma aula experimental de pilates ou musculação no Akili, na Morada da Montanha.">
+<meta property="og:image" content="share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#eeecea">
+<!-- <link rel="canonical" href="https://DOMINIO-DO-CLIENTE/"> (ativar quando o dominio existir) -->
+<meta name="site-kind" content="other">
+<meta name="page-type" content="place">
+<meta name="page-kind" content="place">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/backgrounds/backgrounds.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<link rel="stylesheet" href="assets/icons/icon.css">
+<style>
+:root {
+  --p-bg: #eeecea; --p-surface: #e4e1dd; --p-ink: #333231; --p-muted: #625f5b;
+  --p-accent: #5c6b54; --p-accent-ink: #ffffff; --p-action: #5c6b54; --p-action-ink: #ffffff;
+  --p-inv-bg: #333231; --p-inv-surface: #3e3d3c; --p-inv-ink: #eeecea; --p-inv-muted: #adaba9;
+  --p-inv-accent: #eeecea; --p-inv-accent-ink: #333231; --p-inv-action: #eeecea; --p-inv-action-ink: #333231;
+  --font-display: "Nunito", system-ui, sans-serif;
+  --font-text: "Nunito", system-ui, sans-serif;
+  --display-weight: 400;
+  --display-tracking: -0.02em;
+}
+</style>
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="assets/moments/moments.js">
+<link rel="modulepreload" href="assets/moments/lib.js">
+<link rel="modulepreload" href="assets/moments/picture-develops/moment.js">
+<style>
+  /* o endereco como momento tipografico (sections.md, Designed variety) */
+  html[data-type="place"] .type-moment { margin: 0 0 var(--s-6); font: var(--display-weight) clamp(30px, 6.4vw, 96px)/1.02 var(--font-display); letter-spacing: -0.03em; }
+  html[data-type="place"] .type-moment .tm-link { display: block; color: inherit; text-decoration: none; }
+  html[data-type="place"] .type-moment .tm-link:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.12em; }
+  html[data-type="place"] .t-label { margin: 0 0 var(--s-3); }
+  #treinos .grid { margin-top: var(--s-7); }
+  #visit .visit__cols { grid-template-columns: minmax(0, 1fr); }
+
+  /* a faixa de quatro detalhes da oferta: 1:1 de linha a linha; 2x2 no tablet; duas fotos 4:3 no celular */
+  .strip { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s-5); margin: var(--s-7) 0 0; padding: 0; list-style: none; }
+  .strip img { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; object-position: var(--pos, 50% 50%); border-radius: var(--r-lg); }
+  /* a foto que se revela (picture-develops), na coluna direita, 4:3 */
+  .develop { margin: 0; overflow: hidden; aspect-ratio: 4 / 3; border-radius: var(--r-lg); }
+  .develop > img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: var(--pos, 50% 50%); }
+  @media (min-width: 640px) and (max-width: 1023px) {
+    .strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    #primeira-aula .section-head > p, #primeira-aula .aula-link { display: none; }
+    .strip img:nth-child(n+3) { display: none; }
+    #treinos .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: stretch; }
+    #treinos .grid > .span-4 { grid-column: auto; }
+    .develop { margin-top: var(--s-6); aspect-ratio: auto; height: min(448px, 34svh); }
+  }
+  @media (min-width: 640px) and (max-width: 1023px) and (max-height: 1100px) {
+    #visit .visit { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--s-5); align-items: start; }
+    #visit .pl-photo { --pl-r: 1.45 !important; }
+    #visit .visit__rows > li:first-child { border-top: 0; min-height: 0; align-items: flex-start; }
+    #visit .visit__rows > li:first-child > * { margin-top: 0; }
+    #visit .visit__cols, #visit .visit__col, #visit .hours { align-self: start; align-items: start; align-content: start; margin-top: 0; }
+    html[data-type="place"] #visit .type-moment { font-size: clamp(30px, 5.6vw, 96px); margin-bottom: var(--s-5); }
+  }
+  @media (max-width: 639px) {
+    .strip { grid-template-columns: minmax(0, 1fr); gap: var(--s-3); }
+    .strip, #treinos .grid { margin-top: var(--s-6); }
+    .strip img { aspect-ratio: 3 / 2; }
+    .strip img:nth-child(n+3) { display: none; }
+    #primeira-aula .section-head > p, #primeira-aula .aula-link { display: none; }
+    #visit .visit__rows > li:nth-child(2) { display: none; }
+    html[data-type="place"] .type-moment { margin-bottom: var(--s-5); }
+    .develop { aspect-ratio: 3 / 2; }
+  }
+</style>
+<script type="application/ld+json">{{jsonld}}</script>
+</head>
+<body>
+<!-- type: place (estudio com porta aberta ao publico)
+     deal: hero place (impresso, nao sorteado), nav nav-split, footer footer-columns, close close-photo, rhythm space, buttons block, mark stack, oferta strip, lugar (re-sorteado de pair para story: 4 passos + 2 fotos nao cabem em uma tela), momento de tipo address, rooms n/a
+     palette: three-stones (fundo cor de pedra, acento oliva), type: nunito
+     moments: picture-develops na secao #primeira-aula (a foto da aula se revela uma vez, 1,6 s) -->
+<header class="nav nav--split">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Ir para o conteúdo</a>
+    <a class="nav__logo" href="#top"><span class="mark" data-mark="stack" aria-hidden="true"></span>Akili Pilates</a>
+    <nav class="nav__links" aria-label="Principal">
+      <div class="nav__item"><a class="nav__link" href="#visit">Visita</a></div>
+      <div class="nav__item"><a class="nav__link" href="#treinos">Treinos</a></div>
+      <div class="nav__item"><a class="nav__link" href="#primeira-aula">Primeira aula</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="{{waUrl}}">Agendar aula experimental</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero hero--place" data-enter aria-labelledby="hero-h">
+    <picture class="hero__bg" data-phone-fill style="--ly-pos: 50% 62%; --ly-pos-phone: 38% 50%"><source media="(max-width: 639px)" srcset="assets/img/photo-f179905146-780x975.webp 780w" sizes="100vw"><img src="assets/img/photo-f179905146.webp" srcset="assets/img/photo-f179905146-500.webp 500w, assets/img/photo-f179905146-960.webp 960w, assets/img/photo-f179905146-1280.webp 1280w, assets/img/photo-f179905146.webp 1920w" sizes="100vw" width="1920" height="1280" alt="Estúdio de pilates amplo, com aparelhos, espelhos e cortinas claras, e uma aluna exercitando-se sobre o aparelho" fetchpriority="high" decoding="async" data-source="stand-in" data-subject="pilates studio"></picture>
+    <div class="wrap"><div class="hero-text">
+      <div class="hero__text">
+        <h1 id="hero-h">Pilates e musculação em Resende, RJ</h1>
+        <p class="hero__lead"><span {{heroAssumed}}>{{heroHours}}</span></p>
+        <div class="btn-row"><a class="btn btn--primary" href="{{waUrl}}">Agendar aula experimental</a></div>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="section" id="visit" data-place="visit" aria-labelledby="visit-h">
+    <div class="wrap">
+      <h2 id="visit-h">Visita ao estúdio</h2>
+      <p class="type-moment"><a class="tm-link" href="{{mapUrl}}">{{rua}},<br>{{bairro}}</a></p>
+      <div class="grid grid--top">
+        <div class="visit visit--card span-6">
+          {{openNow}}
+          <div class="visit__cols">
+            <div class="visit__col">
+              <dl class="hours" data-tz="America/Sao_Paulo" {{hoursAssumed}}>{{hoursDl}}</dl>
+            </div>
+          </div>
+          <ul class="visit__rows">
+            {{ratingRow}}
+            <li><span>Planos e valores</span><span>{{plansText}}</span></li>
+          </ul>
+        </div>
+        <figure class="pl-photo pl-photo--end span-6 start-7" style="--pl-r: 1.3333"><img src="assets/img/photo-f84655001.webp" srcset="assets/img/photo-f84655001-500.webp 500w, assets/img/photo-f84655001-960.webp 960w, assets/img/photo-f84655001.webp 1280w" sizes="(max-width: 639px) 100vw, (max-width: 1023px) 100vw, 50vw" width="1280" height="853" alt="Sala ampla com piso de madeira, vigas aparentes e tapetes azuis dispostos para a aula" loading="lazy" decoding="async" data-source="stand-in" data-subject="studio room"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="treinos" aria-labelledby="treinos-h" style="--hm: 2">
+    <div class="wrap">
+      <div class="section-head--split">
+        <h2 id="treinos-h">Treinos de pilates e musculação</h2>
+        <a class="link" href="#visit">Ver horários</a>
+      </div>
+      <div class="grid grid--top">
+        <div class="span-4">
+          <p class="t-label">Pilates</p>
+          <ul class="rows">
+            <li><span class="rows__name">Postura e alinhamento</span><p>Como você se posiciona e se move.</p></li>
+            <li><span class="rows__name">Respiração e controle</span><p>Cada movimento segue a respiração.</p></li>
+            <li><span class="rows__name">Força e mobilidade</span><p>Core, estabilidade e amplitude.</p></li>
+          </ul>
+        </div>
+        <div class="span-4">
+          <p class="t-label">Musculação</p>
+          <ul class="rows">
+            <li><span class="rows__name">Treino de força</span><p>Exercícios com carga para todo o corpo.</p></li>
+            <li><span class="rows__name">Técnica do exercício</span><p>Atenção à execução, com segurança.</p></li>
+            <li><span class="rows__name">Carga que evolui</span><p>Peso e volume sobem no seu ritmo.</p></li>
+          </ul>
+        </div>
+        <div class="span-4">
+          <p class="t-label">Para quem é</p>
+          <ul class="rows">
+            <li><span class="rows__name">Quem está começando</span><p>Primeiro contato com treino orientado.</p></li>
+            <li><span class="rows__name">Quem quer variar</span><p>Pilates e musculação na mesma rotina.</p></li>
+            <li><span class="rows__name">Quem passa o dia sentado</span><p>Mais atenção à postura no dia a dia.</p></li>
+          </ul>
+        </div>
+      </div>
+      <div class="strip">
+        <img src="assets/img/photo-f77785256-960.webp" srcset="assets/img/photo-f77785256-500.webp 500w, assets/img/photo-f77785256-960.webp 960w, assets/img/photo-f77785256.webp 1280w" sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 25vw" width="1280" height="853" alt="Aluna faz exercício com halteres em pé sobre um aparelho de pilates, perto de uma janela" loading="lazy" decoding="async" style="--pos: 52% 40%" data-source="stand-in" data-subject="pilates reformer">
+        <img src="assets/img/photo-f187629241-960.webp" srcset="assets/img/photo-f187629241-500.webp 500w, assets/img/photo-f187629241-960.webp 960w, assets/img/photo-f187629241.webp 1280w" sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 25vw" width="1280" height="853" alt="Mulher de costas alonga os braços acima da cabeça, em frente a uma cortina clara" loading="lazy" decoding="async" style="--pos: 45% 50%" data-source="stand-in" data-subject="stretching">
+        <img src="assets/img/photo-f194319963-960.webp" srcset="assets/img/photo-f194319963-500.webp 500w, assets/img/photo-f194319963-960.webp 960w, assets/img/photo-f194319963.webp 1280w" sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 25vw" width="1280" height="853" alt="Aluna faz rosca com halter diante de um rack de halteres" loading="lazy" decoding="async" style="--pos: 40% 50%" data-source="stand-in" data-subject="dumbbells">
+        <img src="assets/img/photo-f141590146-960.webp" srcset="assets/img/photo-f141590146-500.webp 500w, assets/img/photo-f141590146-960.webp 960w, assets/img/photo-f141590146.webp 1280w" sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 25vw" width="1280" height="853" alt="Rack com halteres pretos organizados por peso numa sala de musculação" loading="lazy" decoding="async" style="--pos: 35% 50%" data-source="stand-in" data-subject="weights rack">
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="primeira-aula" aria-labelledby="aula-h">
+    <div class="wrap grid grid--top">
+      <div class="span-6">
+        <div class="section-head">
+          <h2 id="aula-h">Sua primeira aula em 4 passos</h2>
+          <p>A aula experimental é o seu primeiro contato com o Akili. Ela começa com uma conversa.</p>
+        </div>
+        <ol class="rows">
+          <li><span class="rows__name">Conversa e avaliação</span><p>Seu objetivo, sua rotina e seu movimento.</p><span class="rows__value">1</span></li>
+          <li><span class="rows__name">Aula experimental</span><p>Você conhece o estúdio e o método.</p><span class="rows__value">2</span></li>
+          <li><span class="rows__name">Plano pensado para você</span><p>Um treino montado a partir da conversa.</p><span class="rows__value">3</span></li>
+          <li><span class="rows__name">Evolução acompanhada</span><p>Ajustes no treino conforme seu progresso.</p><span class="rows__value">4</span></li>
+        </ol>
+        <p class="t-small aula-link" style="margin-top: var(--s-5)"><a class="link" href="#visit">Ver horários</a></p>
+      </div>
+      <figure class="develop span-6 start-7" data-moment="picture-develops"><img src="assets/img/photo-f61601237.webp" srcset="assets/img/photo-f61601237-500.webp 500w, assets/img/photo-f61601237-960.webp 960w, assets/img/photo-f61601237.webp 1280w" sizes="(max-width: 1023px) 100vw, 50vw" width="1280" height="853" alt="Instrutor orienta uma aluna em um exercício de pilates sobre o aparelho, em sala clara" loading="lazy" decoding="async" style="--pos: 55% 50%" data-source="stand-in" data-subject="pilates instruction"></figure>
+    </div>
+  </section>
+{{amenitiesSection}}{{reviewsSection}}</main>
+
+<footer class="footer closing" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--photo">
+      <div class="section-head--split">
+        <div><h2 id="close-h">Comece pela aula experimental</h2><p class="t-lead">Escreva no WhatsApp para saber dos valores e combinar o melhor horário.</p></div>
+        <a class="btn btn--primary" href="{{waUrl}}">Agendar aula experimental<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+      </div>
+      <div class="close__media"><img src="assets/img/photo-f47503862.webp" srcset="assets/img/photo-f47503862-500.webp 500w, assets/img/photo-f47503862-960.webp 960w, assets/img/photo-f47503862.webp 1280w" sizes="(max-width: 639px) 230vw, 100vw" width="1280" height="693" alt="Mulher deitada num tapete de pilates, com as pernas elevadas, em sala clara com divisória oriental" loading="lazy" decoding="async" style="--pos: 50% 45%" data-source="stand-in" data-subject="pilates mat"></div>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-6 stack-4">
+          <a class="nav__logo" href="#top"><span class="mark" data-mark="stack" aria-hidden="true"></span>Akili Pilates</a>
+          <p class="footer__lede">Estúdio de pilates e musculação em Resende, RJ.</p>
+        </div>
+        <div class="span-6 start-7 footer__col"><h3>Visita</h3><ul><li><a href="{{mapUrl}}">{{rua}}, {{bairro}}</a></li></ul></div>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; 2026 Akili Pilates &nbsp; Site de prévia, ainda não publicado.</span>
+        <div class="socials">{{instagramLink}}</div>
+        <a class="credits" href="credits.html">Fotografias via Wikimedia Commons</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<nav class="actionbar" aria-label="Ações rápidas">
+  <a class="btn btn--primary" href="{{waUrl}}">Agendar aula experimental</a>
+</nav>
+
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
+</body>
+</html>

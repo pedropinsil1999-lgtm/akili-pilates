@@ -1,0 +1,9 @@
+# Deploy: arraste esta pasta no Netlify (Add new site > Deploy manually) ou conecte o repositorio.
+[build]
+  publish = "."
+
+# Site de previa: nao indexar enquanto nao for o site definitivo.
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
